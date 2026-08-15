@@ -1,3 +1,5 @@
+
+
 # 🎨 AI Illustrator: Effortless Art for Everyone 🚀
 
 [![X (formerly Twitter) Follow @BasedAnarki](https://img.shields.io/twitter/follow/BasedAnarki)](https://twitter.com/BasedAnarki) 
@@ -13,7 +15,7 @@ AI Illustrator is an open-source tool that harnesses best-in-class generative AI
 
 ## Getting Started
 
-1. [Open the notebook in Google Colab](https://colab.research.google.com/github/basedanarki/AI-Illustrator/blob/master/claude_illustrator.ipynb) or in a local Jupyter notebook. (to clone the AI Illustrator repository run `git clone https://github.com/basedanarki/AI-Illustrator.git`)
+1. [Open the notebook in Google Colab](https://colab.research.google.com/github/basedanarki/AI-Illustrator/blob/master/claude_illustrator.ipynb) or in a local Jupyter notebook. (to clone the AI Illustrator repository run `git clone the AI Illustrator repository run `git clone https://github.com/basedanarki/AI-Illustrator.git`)
 2. Set up your API keys for Anthropic and Stability AI (instructions in the notebook)
 3. **Just input your content and let AI Illustrator work its magic!** 🪄
 
@@ -74,6 +76,8 @@ The MCF-CA works so meaningfully for me where it counts, it'll certainly work fo
 ## 🤝 Contributing
 
 We believe in the power of collaboration and open-source innovation. If you're passionate about pushing the boundaries of AI-generated artwork, we invite you to contribute to the AI Illustrator project. Whether you're a developer, designer, or simply someone with great ideas, there are numerous ways to get involved:
+
+Please review our [Code of Conduct](code_of_conduct.md) before contributing.
 
 - 🐛 Submit bug reports and feature requests through our [issue tracker](https://github.com/basedanarki/AI-Illustrator/issues).
 - 💻 Contribute code improvements, optimizations, or new features by submitting a [pull request](https://github.com/basedanarki/AI-Illustrator/pulls).
